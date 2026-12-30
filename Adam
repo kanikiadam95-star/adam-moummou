@@ -15,7 +15,7 @@
             const output = document.getElementById('chatOutput');
             const text = input.value;
             
-            // حط هنا المفتاح ديالك
+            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
             const apiKey = 'YOUR_API_KEY';
 
             output.innerHTML += '<p>أنت: ' + text + '</p>';
